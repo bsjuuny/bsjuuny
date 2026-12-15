@@ -1,3 +1,5 @@
+![David Baek — Senior Software Engineer & Independent AI Product Builder](assets/david-baek-profile-banner.jpg)
+
 # 백승준 | Baek Seungjun (David Baek)
 
 **Senior Software Engineer & Independent AI Product Builder**  
