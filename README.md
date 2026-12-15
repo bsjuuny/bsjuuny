@@ -49,14 +49,17 @@ My independent work explores human-led AI-assisted development, multi-agent orch
 
 ## Featured Projects
 
+[View the five selected project case studies](https://bsjuuny.github.io/techblog/projects/#featured-projects) — architecture, engineering decisions, evidence and limitations.
+
 | Project | Focus | Scope & maturity |
 | --- | --- | --- |
-| [AI Dispatcher](https://github.com/bsjuuny/ai-dispatcher) | AI engineering | Pre-release CLI for routing Claude Code, Codex and local models, with worktree isolation, command-based quality gates and review. Automated mock tests; current real-agent integrations require further verification. |
-| [Kids-Yeyak](https://github.com/bsjuuny/kids-yeyak) | Civic tech | Unofficial family programme discovery from five Seoul data sources, with filtering and booking-time alerts. Device and user testing remain open. |
-| [YourPick](https://github.com/bsjuuny/yourpick) | Data-driven product | Next.js static-export application for searching and comparing childcare institutions using disclosure data. |
-| [NULVERIQ](https://github.com/bsjuuny/nulveriq) | Privacy & security research | Local proof of concept exploring WebAuthn, selective disclosure and privacy-preserving delivery. Not an independently audited or production-ready security product. |
-| [BizRadar](https://github.com/bsjuuny/bizradar) | B2B software | Self-hosted MVP for public-sector IT tenders and support programmes, with local LLM analysis and rule-based matching. Live integrations require further validation. |
+| [AI Dispatcher](https://bsjuuny.github.io/techblog/projects/ai-dispatcher/) · [Source](https://github.com/bsjuuny/ai-dispatcher) | AI engineering | Pre-release CLI for routing Claude Code, Codex and local models, with worktree isolation, command-based quality gates and review. Automated mock tests; current real-agent integrations require further verification. |
+| [NULVERIQ](https://bsjuuny.github.io/techblog/projects/nulveriq/) · [Source](https://github.com/bsjuuny/nulveriq) | Privacy & security research | Local proof of concept exploring WebAuthn, selective disclosure and privacy-preserving delivery. Not an independently audited or production-ready security product. |
+| [BizRadar](https://bsjuuny.github.io/techblog/projects/bizradar/) · [Source](https://github.com/bsjuuny/bizradar) | B2B software | Self-hosted MVP for public-sector IT tenders and support programmes, with local LLM analysis and rule-based matching. Live integrations require further validation. |
+| [YourPick](https://bsjuuny.github.io/techblog/projects/yourpick/) · [Source](https://github.com/bsjuuny/yourpick) | Data-driven product | Next.js static-export application for searching and comparing childcare institutions using disclosure data. |
+| [Kids-Yeyak](https://bsjuuny.github.io/techblog/projects/kids-yeyak/) · [Source](https://github.com/bsjuuny/kids-yeyak) | Civic tech | Unofficial family programme discovery from five Seoul data sources, with filtering and booking-time alerts. Device and user testing remain open. |
 | [Today Signal](https://github.com/bsjuuny/today-signal) | Financial data engineering | Korean-equity observation dashboard with data collection, rule-based scoring, historical outcome checks and deployment automation. Not investment advice. |
+
 
 ### Independent Product Development
 
